@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>भारत ज्ञान AI</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+}
+header {
+  background: #123b30;
+  padding: 22px;
+  text-align: center;
+}
+header h1 { color: #ffcc33; }
+main {
+  padding: 20px;
+  max-width: 650px;
+  margin: auto;
+}
+.card {
+  background: #1e293b;
+  padding: 18px;
+  margin: 15px 0;
+  border-radius: 12px;
+}
+button {
+  background: #16865c;
+  color: white;
+  border: 0;
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin: 5px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>🇮🇳 भारत ज्ञान AI</h1>
+<p>भारत को जानें, समझें और सीखें</p>
+</header>
+<main>
+<div class="card">
+<h2>संविधान और भारतीय राजनीति</h2>
+<p>भारतीय संविधान, संसद, प्रधानमंत्री और मुख्यमंत्री की जानकारी।</p>
+</div>
+<div class="card">
+<h2>बिहार विशेष</h2>
+<p>बिहार सरकार, विधानसभा और सरकारी योजनाएँ।</p>
+</div>
+<div class="card">
+<h2>सरकारी योजनाएँ</h2>
+<p>केंद्र और राज्य सरकार की योजनाओं की जानकारी।</p>
+</div>
+<div class="card">
+<h2>AI से सवाल पूछें</h2>
+<input id="question" placeholder="अपना सवाल लिखें..."
+style="width:90%;padding:12px">
+<button onclick="ask()">पूछें</button>
+<p id="answer">यह शुरुआती डेमो है। AI सेवा अभी जुड़ी नहीं है।</p>
+</div>
+</main>
+<script>
+function ask() {
+ document.getElementById("answer").innerText =
+ "आपका सवाल दर्ज हुआ: " +
+ document.getElementById("question").value +
+ "। AI सेवा अभी जोड़ी जानी बाकी है।";
+}
+</script>
+</body>
+</html>
