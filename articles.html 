@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>संविधान के अनुच्छेद</title>
+<style>
+body{background:#101827;color:white;font-family:Arial;line-height:1.7;padding:15px}
+h1,h2{color:#ffca42}
+.card{background:#243247;padding:16px;margin:15px 0;border-radius:12px}
+</style>
+</head>
+<body>
+<h1>🇮🇳 संविधान के महत्वपूर्ण अनुच्छेद</h1>
+<div class="card">
+<h2>अनुच्छेद 14</h2>
+<p>कानून के समक्ष समानता और कानूनों का समान संरक्षण।</p>
+</div>
+<div class="card">
+<h2>अनुच्छेद 19</h2>
+<p>नागरिकों को निर्धारित स्वतंत्रताएँ प्रदान करता है, जिन पर संवैधानिक प्रतिबंध लागू हो सकते हैं।</p>
+</div>
+<div class="card">
+<h2>अनुच्छेद 21</h2>
+<p>जीवन और व्यक्तिगत स्वतंत्रता का संरक्षण करता है।</p>
+</div>
+<div class="card">
+<h2>अनुच्छेद 21A</h2>
+<p>6 से 14 वर्ष के बच्चों के लिए निःशुल्क और अनिवार्य शिक्षा का प्रावधान।</p>
+</div>
+<div class="card">
+<h2>अनुच्छेद 32</h2>
+<p>मौलिक अधिकारों के संरक्षण के लिए सर्वोच्च न्यायालय जाने का अधिकार।</p>
+</div>
+<div class="card">
+<h2>अनुच्छेद 51A</h2>
+<p>नागरिकों के मौलिक कर्तव्य।</p>
+</div>
+<p><a href="samvidhan.html" style="color:#80caff">← संविधान के मुख्य पेज पर जाएँ</a></p>
+<p><a href="index.html" style="color:#80caff">मुख्य होमपेज पर जाएँ</a></p>
+</body>
+</html>
